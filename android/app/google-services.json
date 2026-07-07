@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "662989535327",
+    "project_id": "women-s-safety-applicati-369ed",
+    "storage_bucket": "women-s-safety-applicati-369ed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:662989535327:android:77fad43f39cc15f33503ea",
+        "android_client_info": {
+          "package_name": "com.example.graduation_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTTSH0drFLN3Yx_aWDTrh2Vt-IKH1u9r0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
